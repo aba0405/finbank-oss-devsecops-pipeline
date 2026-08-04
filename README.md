@@ -30,3 +30,7 @@ _(gate-block demos land here in Phase 5)_
 ### Phase 1 — FastAPI app running
 ![FinBank API Swagger UI](docs/evidence/01-app-running.png)
 *FastAPI FinBank app live locally with auto-generated Swagger docs.*
+
+### Phase 2 — Terraform validated
+![Terraform validate success](docs/evidence/02-terraform-validate.png)
+*ECS Fargate + ALB infrastructure as Terraform — `terraform validate` passing clean.*
