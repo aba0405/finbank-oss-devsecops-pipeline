@@ -24,3 +24,9 @@ _(gate-block demos land here in Phase 5)_
 
 ## Status
 🚧 In progress — Phase 0
+
+## 📸 Evidence of Work
+
+### Phase 1 — FastAPI app running
+![FinBank API Swagger UI](docs/evidence/01-app-running.png)
+*FastAPI FinBank app live locally with auto-generated Swagger docs.*
