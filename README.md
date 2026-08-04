@@ -9,7 +9,7 @@ contrast AWS-native vs. open-source DevSecOps approaches.
 | Concern | Tool |
 |---|---|
 | Secrets | Gitleaks |
-| SAST | Semgrep + SonarQube |
+| SAST | Semgrep (custom rules) + SonarQube + CodeQL |
 | SCA / deps | Trivy (fs) |
 | Image scan | Trivy (image) |
 | IaC scan | Trivy-config + Checkov |

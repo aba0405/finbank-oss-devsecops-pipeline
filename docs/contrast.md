@@ -4,7 +4,7 @@
 |---|---|---|
 | Orchestrator | CodePipeline V2 | GitHub Actions |
 | Secrets | git-secrets | Gitleaks |
-| SAST | Amazon Inspector | Semgrep + SonarQube |
+| SAST | Amazon Inspector | Semgrep (custom rules) + SonarQube + CodeQL |
 | SCA / deps | Amazon Inspector | Trivy (fs/deps) |
 | Image scan | Inspector (ECR) | Trivy (image) |
 | IaC scan | (none native) | Trivy-config + Checkov |
