@@ -23,7 +23,7 @@ See [docs/contrast.md](docs/contrast.md).
 _(gate-block demos land here in Phase 5)_
 
 ## Status
-🚧 In progress — Phase 0
+🚧 In progress — Phase 1 complete, starting Phase 2
 
 ## 📸 Evidence of Work
 
