@@ -1,0 +1,4 @@
+fastapi==0.109.0
+uvicorn==0.27.0
+# FLAW 3: intentionally outdated — has known CVEs for Trivy to flag
+python-multipart==0.0.5
